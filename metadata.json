@@ -1,0 +1,5 @@
+{
+  "name": "Renngo",
+  "description": "A logistics aggregation platform with dynamic bidding, real-time tracking, and a pre-funded wallet system for riders.",
+  "requestFramePermissions": ["geolocation"]
+}
